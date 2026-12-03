@@ -28,8 +28,8 @@ export const experience: Experience[] = [
     {
         company: 'Lopti',
         role: {
-            en: 'Senior Frontend Developer',
-            pt: 'Senior Frontend Developer',
+            en: 'Senior Frontend Developer / Frontend Tech Lead',
+            pt: 'Senior Frontend Developer / Frontend Tech Lead',
         },
         start: '2025-05',
         end: '2025-09',
@@ -43,14 +43,14 @@ export const experience: Experience[] = [
     {
         company: 'Accenture',
         role: {
-            en: 'Application Development Senior Consultant',
-            pt: 'Application Development Senior Consultant',
+            en: 'Application Development Senior Consultant / Team Lead',
+            pt: 'Application Development Senior Consultant / Team Lead',
         },
         start: '2022-02',
         end: '2024-10',
         summary: {
-            en: 'Mobile and web delivery for enterprise clients: React Native and Flutter apps for RD, an auto financing platform for a Mexican bank, and GCP data platforms.',
-            pt: 'Entregas mobile e web para clientes enterprise: apps React Native e Flutter para a RD, uma plataforma de financiamento automotivo para um banco mexicano e plataformas de dados no GCP.',
+            en: 'Mobile and web delivery for enterprise clients: React Native and Flutter apps for RD, a Salesforce-integrated Flutter messaging app for Banco BV, an auto financing platform for a Mexican bank, and GCP data platforms.',
+            pt: 'Entregas mobile e web para clientes enterprise: apps React Native e Flutter para a RD, um app de mensagens em Flutter integrado ao Salesforce para o Banco BV, uma plataforma de financiamento automotivo para um banco mexicano e plataformas de dados no GCP.',
         },
         stack: ['React Native', 'Flutter', 'React', 'Redux', 'Node.js', 'GCP'],
     },
@@ -69,7 +69,7 @@ export const experience: Experience[] = [
     {
         company: 'wepulse',
         role: { en: 'Frontend Developer', pt: 'Frontend Developer' },
-        start: '2019-10',
+        start: '2019-09',
         end: '2020-03',
         location: { en: 'São Paulo, Brazil', pt: 'São Paulo, Brasil' },
         summary: {

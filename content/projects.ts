@@ -171,8 +171,8 @@ export const projects: Project[] = [
             pt: 'A plataforma combinava análise de documentos com um chat de IA, permitindo revisar documentos, identificar discrepâncias e interagir com a IA sobre seu conteúdo.',
         },
         role: {
-            en: 'Worked primarily on the core frontend of the platform, building interfaces with React and Redux and collaborating closely with the AI team on how documents and AI responses were presented and handled in the product. I also worked with WebSockets for the chat experience and occasionally contributed to the landing page.',
-            pt: 'Trabalhei principalmente no frontend core da plataforma, construindo interfaces com React e Redux e colaborando de perto com o time de IA sobre como documentos e respostas da IA eram apresentados e tratados no produto. Também trabalhei com WebSockets na experiência de chat e contribuí pontualmente com a landing page.',
+            en: 'Worked primarily on the core frontend of the platform, building interfaces with React and Redux and collaborating closely with the AI team on how documents and AI responses were presented and handled in the product. As Frontend Tech Lead, I also led frontend architecture, development standards and code reviews, worked with WebSockets for the chat experience and occasionally contributed to the landing page.',
+            pt: 'Trabalhei principalmente no frontend core da plataforma, construindo interfaces com React e Redux e colaborando de perto com o time de IA sobre como documentos e respostas da IA eram apresentados e tratados no produto. Como Frontend Tech Lead, também liderei a arquitetura frontend, os padrões de desenvolvimento e os code reviews, trabalhei com WebSockets na experiência de chat e contribuí pontualmente com a landing page.',
         },
         highlights: {
             en: [

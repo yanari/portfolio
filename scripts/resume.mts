@@ -49,7 +49,7 @@ function build(locale: Locale) {
     const portfolio = `${siteUrl}${locale === 'pt' ? '/pt' : ''}`
     return {
         name: profile.fullName,
-        headline: profile.role[locale],
+        headline: resume.headline[locale],
         contacts: [
             { text: profile.location[locale] },
             { text: profile.email, href: `mailto:${profile.email}` },
@@ -59,7 +59,7 @@ function build(locale: Locale) {
         ],
         summary: resume.summary[locale],
         jobs: experience.map((job) => ({
-            title: job.role[locale],
+            title: resume.roles[`${job.company}@${job.start}` as keyof typeof resume.roles]?.[locale] ?? job.role[locale],
             company: job.company,
             location: job.location?.[locale],
             dates: `${month(job.start, locale)} – ${job.end ? month(job.end, locale) : present}`,
@@ -69,7 +69,7 @@ function build(locale: Locale) {
         })),
         skills: stack.map((g) => ({
             label: resume.skillLabels[g.key as keyof typeof resume.skillLabels]?.[locale] ?? g.key,
-            items: g.items.join(', '),
+            items: [...g.items, ...(resume.extraSkills[g.key as keyof typeof resume.extraSkills] ?? [])].join(', '),
         })),
         education: education.map((e) => ({
             course: e.course[locale],

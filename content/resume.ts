@@ -6,10 +6,32 @@ import type { Localized } from './i18n'
  * stay in sync. Build with `pnpm resume`.
  */
 export const resume = {
-    summary: {
-        en: 'Senior Frontend & Mobile Developer with 6+ years of experience building web and mobile products with React, TypeScript, Next.js, React Native and Flutter. Shipped products for retail, fintech, streaming, telecom and legal AI — from interface architecture and reusable components to API integration and cloud services on GCP.',
-        pt: 'Desenvolvedora Frontend & Mobile Sênior com mais de 6 anos de experiência construindo produtos web e mobile com React, TypeScript, Next.js, React Native e Flutter. Entreguei produtos para varejo, fintech, streaming, telecom e IA jurídica — da arquitetura de interface e componentes reutilizáveis à integração com APIs e serviços cloud no GCP.',
+    /** Resume headline. Matches the "Senior Software Engineer" title ATS filters search for; the site keeps `profile.role`. */
+    headline: {
+        en: 'Senior Software Engineer | Frontend, Full Stack & Mobile',
+        pt: 'Engenheira de Software Sênior | Frontend, Full Stack & Mobile',
     } satisfies Localized,
+
+    summary: {
+        en: 'Senior Software Engineer with 5+ years building web, mobile and full-stack products with React, TypeScript, Next.js, React Native, Flutter and Node.js. Shipped for retail, fintech, streaming, telecom and legal AI: frontend architecture and reusable UI components, iOS and Android apps in production, REST and real-time (WebSocket) APIs, PostgreSQL and SQL, and cloud services on Google Cloud Platform (GCP).',
+        pt: 'Engenheira de Software Sênior com mais de 5 anos construindo produtos web, mobile e full stack com React, TypeScript, Next.js, React Native, Flutter e Node.js. Entregas para varejo, fintech, streaming, telecom e IA jurídica: arquitetura frontend e componentes de UI reutilizáveis, apps iOS e Android em produção, APIs REST e em tempo real (WebSockets), PostgreSQL e SQL, e serviços cloud no Google Cloud Platform (GCP).',
+    } satisfies Localized,
+
+    /** Resume-only job titles, keyed like `bullets`. Functional title first, official title kept in parentheses. */
+    roles: {
+        'Accenture@2022-02': {
+            en: 'Senior Software Engineer / Team Lead (Application Development Senior Consultant)',
+            pt: 'Engenheira de Software Sênior / Team Lead (Application Development Senior Consultant)',
+        },
+    } satisfies Record<string, Localized>,
+
+    /** Resume-only skills added to the groups in `content/stack.ts` (ATS keywords the site doesn't need to list) */
+    extraSkills: {
+        frontend: ['HTML5', 'CSS3', 'Responsive design'],
+        mobile: ['iOS', 'Android'],
+        backend: ['SQL', 'WebSockets'],
+        practice: ['Git', 'GitHub Actions'],
+    } satisfies Record<string, string[]>,
 
     sectionTitles: {
         summary: { en: 'Summary', pt: 'Resumo' },
@@ -59,24 +81,26 @@ export const resume = {
                 'Built core screens and reusable UI components of a legal AI platform with React, Redux and TypeScript.',
                 'Implemented real-time communication for the AI chat using WebSockets.',
                 'Worked closely with the AI team on the frontend experience around legal documents and AI responses.',
-                'Contributed to frontend architecture, development standards and code reviews.',
+                'As Frontend Tech Lead, led frontend architecture, development standards and code reviews.',
             ],
             pt: [
                 'Desenvolvi as principais telas e componentes de UI reutilizáveis de uma plataforma de IA jurídica com React, Redux e TypeScript.',
                 'Implementei a comunicação em tempo real do chat com IA usando WebSockets.',
                 'Trabalhei junto ao time de IA na experiência frontend envolvendo documentos jurídicos e respostas da IA.',
-                'Contribuí com a arquitetura frontend, padrões de desenvolvimento e code reviews.',
+                'Como Frontend Tech Lead, liderei a arquitetura frontend, os padrões de desenvolvimento e os code reviews.',
             ],
         },
         'Accenture@2022-02': {
             en: [
                 'Led Google Analytics 4 and Salesforce integrations in the React Native and Flutter apps of RaiaDrogasil (RD) — the channel behind 75% of its digital interactions and 17% of its sales.',
+                'Led the technical work on a Salesforce-integrated messaging app for Banco BV, built with Flutter, supporting customer communication workflows.',
                 'Built the frontend of AutoMarket, a vehicle marketplace and financing platform for a major Mexican bank, with React and Redux from Figma designs, in a Spanish-speaking team.',
                 'Co-designed and implemented a GCP data monetization platform for TIM Brasil (Cloud Run, Pub/Sub, Cloud Functions, BigQuery, Python, Flask) over behavioral data from 62M+ customers.',
                 'Migrated a legacy system to Node.js with cron jobs and GCP services (Pub/Sub, Cloud Scheduler, Cloud Functions).',
             ],
             pt: [
                 'Liderei integrações de Google Analytics 4 e Salesforce nos apps React Native e Flutter da RaiaDrogasil (RD) — canal responsável por 75% das interações digitais e 17% das vendas.',
+                'Liderei tecnicamente um app de mensagens integrado ao Salesforce para o Banco BV, desenvolvido em Flutter, apoiando fluxos de comunicação com clientes.',
                 'Desenvolvi o frontend do AutoMarket, marketplace de veículos com financiamento para um grande banco mexicano, com React e Redux a partir do Figma, em um time de língua espanhola.',
                 'Projetei e implementei uma plataforma de monetização de dados no GCP para a TIM Brasil (Cloud Run, Pub/Sub, Cloud Functions, BigQuery, Python, Flask) sobre dados comportamentais de mais de 62 milhões de clientes.',
                 'Migrei um sistema legado para Node.js com cron jobs e serviços GCP (Pub/Sub, Cloud Scheduler, Cloud Functions).',
@@ -94,7 +118,7 @@ export const resume = {
                 'Apliquei TDD e automatizei CI/CD com GitHub Actions para releases multiplataforma.',
             ],
         },
-        'wepulse@2019-10': {
+        'wepulse@2019-09': {
             en: [
                 'Built a responsive health services platform with React, Redux, Styled Components and SASS.',
                 'Created reusable UI components and integrated REST APIs with the backend team.',
